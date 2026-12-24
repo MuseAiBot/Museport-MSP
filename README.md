@@ -1,7 +1,7 @@
 <div align="center">
 
 # Museport-MSP
-![Museport MSP hero banner](assets/hero.svg)
+
 > Muse Hosting — a dark, playful static concept site exploring portable hosting, settings, and safer Muse migrations.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
